@@ -1,0 +1,739 @@
+﻿Level Name,Micro-step,Speaking Subskill,Example tasks to develop the subskill,Copy and paste prompt template
+1 Speaking: Sounds / Decoding,1.1,Repeat individual Spanish phonemes and familiar words after a model with accurate sound reproduction,"1. Choral Repeat — Students listen to the teacher say a phoneme or word and repeat it together as a class.
+2. Individual Echo Drill — Students take turns repeating a spoken model individually after the teacher.
+3. Call and Response — The teacher calls out a target phoneme; students respond immediately by saying it back.
+4. Sound Chain — Students repeat a growing sequence of phonemes or words, adding one new item each round.
+5. Speed Round Drill — Students repeat a target phoneme or word three times at increasing speed on the teacher's cue.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Repeat individual Spanish phonemes and familiar words after a model with accurate sound reproduction.
+The five tasks are:
+1. Choral Repeat
+2. Individual Echo Drill
+3. Call and Response
+4. Sound Chain
+5. Speed Round Drill
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Speaking: Sounds / Decoding,1.2,"Read single familiar words aloud using sound-spelling rules (e.g. j = /x/, ll, ñ, vowel consistency)","1. Read Aloud from a Word List — Students read individual Spanish words aloud from a list, applying a targeted sound-spelling rule.
+2. Phoneme Spotlight — Students read a word aloud and name the sound-spelling rule they applied.
+3. Sound-Spelling Rule Drill — The teacher says a sound; students say a Spanish word that uses the corresponding spelling.
+4. Teacher Correction Loop — The teacher reads a word with a deliberate pronunciation error; students say the correct version.
+5. Rule Grouping Aloud — Students hear a set of words and sort them aloud into groups by the sound-spelling rule that applies.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Read single familiar words aloud using sound-spelling rules (e.g. j = /x/, ll, ñ, vowel consistency).
+The five tasks are:
+1. Read Aloud from a Word List
+2. Phoneme Spotlight
+3. Sound-Spelling Rule Drill
+4. Teacher Correction Loop
+5. Rule Grouping Aloud
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Speaking: Sounds / Decoding,1.3,Reproduce familiar vocabulary from memory with correct pronunciation when shown an image prompt (no written support),"1. English Cue, Spanish Response — The teacher says a word in English; students immediately say the Spanish equivalent aloud from memory.
+2. Category Sprint — The teacher names a category; students say as many Spanish words from that category as they can from memory.
+3. Vanishing List — The teacher reads a vocabulary list aloud, removing items one by one; students fill each gap from memory.
+4. Blind Recall Test — Students close all books and say a set of vocabulary items aloud from memory in any order.
+5. Round-the-Class Retrieval — Each student says one vocabulary word in turn from memory; no word may be repeated.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Reproduce familiar vocabulary from memory with correct pronunciation when shown an image prompt (no written support).
+The five tasks are:
+1. English Cue, Spanish Response
+2. Category Sprint
+3. Vanishing List
+4. Blind Recall Test
+5. Round-the-Class Retrieval
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Speaking: Sounds / Decoding,1.4,Say noun phrases aloud with the correct article (el/la) and accurate pronunciation of both words,"1. Article and Noun Drill — The teacher says a noun; students say the complete phrase with the correct article aloud.
+2. Phrase Build-Up — Students hear a list of nouns and produce each one as a full noun phrase with the correct article.
+3. Error Correction Aloud — The teacher says a noun phrase with the wrong article; students say the correct version.
+4. Gender Decision Race — Students are given a noun orally and must say it with the correct article as quickly as possible.
+5. Oral Gender Test — Students hear a series of nouns and produce each one with the correct article without any written support.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Say noun phrases aloud with the correct article (el/la) and accurate pronunciation of both words.
+The five tasks are:
+1. Article and Noun Drill
+2. Phrase Build-Up
+3. Error Correction Aloud
+4. Gender Decision Race
+5. Oral Gender Test
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Speaking: Sounds / Decoding,1.5,Distinguish and reproduce minimal pairs or phonologically close words accurately under slight time pressure,"1. Same or Different? — Students hear two words and say aloud whether they sound the same or different.
+2. Minimal Pair Repeat — Students hear a minimal pair and repeat both words accurately in sequence.
+3. Choose and Say — The teacher says two similar words; students repeat only the one that contains the target sound.
+4. Rapid Minimal Pair Drill — Students say a series of minimal pairs at speed, maintaining accurate distinction between each pair.
+5. Timed Pronunciation Sprint — Students produce as many minimal pair items as possible correctly within thirty seconds.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Distinguish and reproduce minimal pairs or phonologically close words accurately under slight time pressure.
+The five tasks are:
+1. Same or Different?
+2. Minimal Pair Repeat
+3. Choose and Say
+4. Rapid Minimal Pair Drill
+5. Timed Pronunciation Sprint
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Speaking: Words,2.1,Name high-frequency Spanish nouns and adjectives aloud from image or English prompts,"1. English to Spanish Word Drill — The teacher says a word in English; students immediately say the Spanish equivalent aloud.
+2. Category Sprint — The teacher names a category; students say as many Spanish nouns or adjectives from that category as possible aloud.
+3. Word Translation Chain — Students go round the class, each translating one English word into Spanish aloud.
+4. Teacher Prompts First Letter — The teacher says the first letter of a target word; students say the full Spanish word aloud.
+5. Timed Word Recall — Students have sixty seconds to say as many Spanish nouns or adjectives as they can from memory.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Name high-frequency Spanish nouns and adjectives aloud from image or English prompts.
+The five tasks are:
+1. English to Spanish Word Drill
+2. Category Sprint
+3. Word Translation Chain
+4. Teacher Prompts First Letter
+5. Timed Word Recall
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Speaking: Words,2.2,"Produce simple verb forms aloud including infinitives and common present tense conjugations (yo, tú, él/ella forms)","1. Conjugation Drill — The teacher says a subject pronoun and an infinitive; students produce the correct present tense form aloud.
+2. Verb Transformation Race — Students hear a verb in the infinitive and say it conjugated in a given form as quickly as possible.
+3. Subject Swap Drill — The teacher says a sentence with one subject; students say it with a different subject, changing the verb form.
+4. Chain Conjugation — The class goes round in a circle, each student producing the next conjugated form of a target verb.
+5. Oral Verb Test — Students hear a sequence of subject and infinitive prompts and produce the correct conjugated form aloud.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Produce simple verb forms aloud including infinitives and common present tense conjugations (yo, tú, él/ella forms).
+The five tasks are:
+1. Conjugation Drill
+2. Verb Transformation Race
+3. Subject Swap Drill
+4. Chain Conjugation
+5. Oral Verb Test
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Speaking: Words,2.3,Say noun and adjective phrases aloud with correct gender and number agreement,"1. Agreement Drill — The teacher says a noun; students say a complete noun phrase with the correct adjective form and agreement.
+2. Singular to Plural — The teacher says a singular noun phrase; students produce the plural version with correct agreement aloud.
+3. Error Correction Aloud — The teacher says a phrase with a deliberate agreement error; students say the corrected version.
+4. Expand the Noun Phrase — Students are given a noun orally and must add a correct adjective aloud, adjusting for gender and number.
+5. Oral Agreement Test — Students hear a series of noun and adjective prompts and produce the full agreed phrase aloud.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Say noun and adjective phrases aloud with correct gender and number agreement.
+The five tasks are:
+1. Agreement Drill
+2. Singular to Plural
+3. Error Correction Aloud
+4. Expand the Noun Phrase
+5. Oral Agreement Test
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Speaking: Words,2.4,"Translate individual English words into spoken Spanish on demand, including the correct article for nouns","1. Rapid Oral Translation — The teacher says an English word; students immediately say the Spanish equivalent aloud, including the article for nouns.
+2. Article Addition Drill — Students are given a Spanish noun without an article and must say it aloud with the correct el or la.
+3. Translation Sprint — Students translate a sequence of English words into Spanish aloud as quickly as possible.
+4. Oral Dictionary Test — Students hear English words one at a time and give the full Spanish translation aloud, with articles where required.
+5. Peer Translation Challenge — Students take turns saying an English word for their partner to translate aloud into Spanish.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Translate individual English words into spoken Spanish on demand, including the correct article for nouns.
+The five tasks are:
+1. Rapid Oral Translation
+2. Article Addition Drill
+3. Translation Sprint
+4. Oral Dictionary Test
+5. Peer Translation Challenge
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Speaking: Words,2.5,"Produce a list of vocabulary items aloud from memory at pace, with correct pronunciation and no visual support","1. Timed Word Sprint — Students say as many vocabulary items as they can from memory aloud within sixty seconds.
+2. Category Recall Race — Students recall all target words from a given category aloud from memory in any order.
+3. Beat the Clock — Students must say a fixed list of vocabulary items aloud before the teacher counts to ten.
+4. No-Look Retrieval Test — Students close all books and notes and say a full set of vocabulary items aloud from memory.
+5. Relay Recall — Students go round the class, each saying one vocabulary item in turn from memory at pace.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Produce a list of vocabulary items aloud from memory at pace, with correct pronunciation and no visual support.
+The five tasks are:
+1. Timed Word Sprint
+2. Category Recall Race
+3. Beat the Clock
+4. No-Look Retrieval Test
+5. Relay Recall
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Speaking: Phrases / Chunks,3.1,Say short memorised noun phrase chunks aloud accurately (determiner + noun + adjective),"1. Chunk Recall Drill — Students hear a category prompt and produce a complete noun phrase chunk from memory aloud.
+2. Chunk Repetition Chain — Students repeat a series of noun phrase chunks, adding one new chunk each round.
+3. Complete the Chunk — The teacher says the determiner and noun; students say the full chunk aloud by adding the correct adjective.
+4. Error Correction Practice — The teacher says a noun phrase chunk with a wrong word; students identify and say the correct version aloud.
+5. Oral Chunk Test — Students hear an English noun phrase and produce the Spanish equivalent as a complete chunk aloud.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Say short memorised noun phrase chunks aloud accurately (determiner + noun + adjective).
+The five tasks are:
+1. Chunk Recall Drill
+2. Chunk Repetition Chain
+3. Complete the Chunk
+4. Error Correction Practice
+5. Oral Chunk Test
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Speaking: Phrases / Chunks,3.2,"Produce opinion phrases aloud using taught patterns (me gusta + noun, odio + infinitive, me encanta + noun)","1. Opinion Pattern Drill — The teacher says a topic word; students produce a full opinion phrase using a given pattern aloud.
+2. Pattern Swap Practice — Students express the same opinion using three different structures in sequence aloud.
+3. True Opinion Round — Each student says one true opinion sentence aloud using a taught pattern; no structure may be repeated.
+4. Peer Opinion Exchange — Students take turns giving and responding to opinion statements aloud using taught phrase patterns.
+5. Opinion Sentence Completion — The teacher says the beginning of an opinion phrase; students complete it aloud with a noun or infinitive.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Produce opinion phrases aloud using taught patterns (me gusta + noun, odio + infinitive, me encanta + noun).
+The five tasks are:
+1. Opinion Pattern Drill
+2. Pattern Swap Practice
+3. True Opinion Round
+4. Peer Opinion Exchange
+5. Opinion Sentence Completion
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Speaking: Phrases / Chunks,3.3,"Use negative constructions correctly in spoken phrases (no + verb, no tengo, no me gusta)","1. Negative Transformation Drill — The teacher says a positive phrase; students immediately say the negative version aloud.
+2. Negative Response Practice — The teacher asks a question in Spanish; students answer aloud using a negative construction.
+3. Contradict the Teacher — The teacher makes a statement; students disagree aloud using the correct negative form.
+4. Positive to Negative Sprint — Students convert a list of positive sentences to the negative aloud as quickly as possible.
+5. Negative Sentence Completion — The teacher says the beginning of a negative phrase and students complete it aloud.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Use negative constructions correctly in spoken phrases (no + verb, no tengo, no me gusta).
+The five tasks are:
+1. Negative Transformation Drill
+2. Negative Response Practice
+3. Contradict the Teacher
+4. Positive to Negative Sprint
+5. Negative Sentence Completion
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Speaking: Phrases / Chunks,3.4,"Read short written phrases aloud with correct pronunciation, word stress and natural phrasing","1. Phrase Read-Aloud Drill — Students take turns reading short Spanish phrases aloud, focusing on stress and natural phrasing.
+2. Read, Cover, Say — Students read a phrase silently, cover it, then say it aloud from memory with natural pronunciation.
+3. Teacher Models, Pupils Mirror — The teacher reads a phrase aloud with natural prosody; students repeat it with the same stress and rhythm.
+4. Stress Identification Aloud — Students read a phrase aloud and identify which word carries the main stress.
+5. Read-Aloud with Peer Correction — Students read phrases aloud in pairs and correct each other's stress or pronunciation errors.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Read short written phrases aloud with correct pronunciation, word stress and natural phrasing.
+The five tasks are:
+1. Phrase Read-Aloud Drill
+2. Read, Cover, Say
+3. Teacher Models, Pupils Mirror
+4. Stress Identification Aloud
+5. Read-Aloud with Peer Correction
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Speaking: Phrases / Chunks,3.5,"Use verb and infinitive patterns aloud (quiero, voy a, tengo que + infinitive) to express intention or obligation","1. Pattern Production Drill — The teacher gives a subject and an infinitive; students produce the complete verb and infinitive structure aloud.
+2. Intention Statement Practice — Students produce three sentences aloud using different verb and infinitive patterns to express what they want, are going to do, or have to do.
+3. Sentence Completion Aloud — The teacher says a modal verb; students complete the phrase aloud with the correct infinitive.
+4. Structure Substitution Drill — Students say a sentence with one verb and infinitive structure, then say it aloud with a different structure.
+5. Oral Translation with Structures — Students hear English phrases expressing intention or obligation and translate them aloud using taught patterns.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Use verb and infinitive patterns aloud (quiero, voy a, tengo que + infinitive) to express intention or obligation.
+The five tasks are:
+1. Pattern Production Drill
+2. Intention Statement Practice
+3. Sentence Completion Aloud
+4. Structure Substitution Drill
+5. Oral Translation with Structures
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Speaking: Phrases / Chunks,3.6,"Translate short English phrases into spoken Spanish using taught structures, including correct word order and agreement","1. Phrase Translation Drill — The teacher says an English phrase; students immediately translate it into Spanish aloud using taught structures.
+2. Word Order Focus Aloud — Students translate a phrase, then say it again self-correcting any word order they got wrong.
+3. Speed Translation — Students translate a sequence of English phrases into Spanish aloud as quickly as possible.
+4. Peer Translation Test — Students take turns providing an English phrase for their partner to translate aloud into Spanish.
+5. Translation with Agreement Check — Students translate phrases involving nouns and adjectives aloud, paying attention to agreement as they speak.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Translate short English phrases into spoken Spanish using taught structures, including correct word order and agreement.
+The five tasks are:
+1. Phrase Translation Drill
+2. Word Order Focus Aloud
+3. Speed Translation
+4. Peer Translation Test
+5. Translation with Agreement Check
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Speaking: Sentences,4.1,Produce simple present tense sentences aloud independently using subject + verb + complement structure,"1. Sentence Builder Drill — The teacher gives a subject and topic; students produce a complete subject, verb and complement sentence aloud.
+2. Substitution Drill — Students say a model sentence, then substitute one element at a time to produce new sentences aloud.
+3. Oral Sentence Production — Students produce a present tense sentence aloud on a given topic without a model or written support.
+4. Present Tense Round — Each student says one present tense sentence aloud; no verb may be repeated.
+5. Oral Sentence Translation — Students hear English sentences and produce Spanish equivalents aloud with correct present tense structure.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Produce simple present tense sentences aloud independently using subject + verb + complement structure.
+The five tasks are:
+1. Sentence Builder Drill
+2. Substitution Drill
+3. Oral Sentence Production
+4. Present Tense Round
+5. Oral Sentence Translation
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Speaking: Sentences,4.2,"Extend spoken sentences with opinions and reasons using connectives (porque, pero, aunque, sin embargo)","1. Extension Drill — Students hear a short sentence and must extend it aloud by adding a reason using porque or a contrast using pero.
+2. Connective Substitution — Students say a sentence aloud, then say it again with a different connective each time.
+3. Opinion and Reason Chain — Students say an opinion sentence and immediately add a reason using porque.
+4. Sentence Completion Aloud — The teacher says the first clause; students complete the sentence aloud using a target connective.
+5. Extended Oral Response — Students produce three extended sentences aloud on a given topic, each using a different connective.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Extend spoken sentences with opinions and reasons using connectives (porque, pero, aunque, sin embargo).
+The five tasks are:
+1. Extension Drill
+2. Connective Substitution
+3. Opinion and Reason Chain
+4. Sentence Completion Aloud
+5. Extended Oral Response
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Speaking: Sentences,4.3,"Speak in more than one tense, distinguishing present, preterite and immediate future (voy a + infinitive)",Tense-switching oral task: teacher shows a prompt card specifying a tense (present / preterite / future); pupils say the sentence in that tense. Progress to multi-tense prompt cards where pupils produce one sentence in each of three tenses about the same topic without pausing to plan.,"You are creating a Spanish speaking task for [YEAR GROUP] pupils. Task type: Multi-tense spoken production task Topic: [TOPIC] Vocabulary: [VOCABULARY LIST — use only this vocabulary unless told otherwise] Support level: [SUPPORT LEVEL] Target subskill: [TARGET SUBSKILL]
+Format the output as two PowerPoint slides:
+TASK SLIDE Title (28pt): [Write a short, specific task title] Exercises (24pt): Write exactly 7 exercises. Each exercise should require pupils to hear a tense prompt and say a Spanish sentence aloud in that tense, or produce sentences in present, preterite and immediate future about the same topic. Number each exercise 1 to 7.
+ANSWER SLIDE Title (28pt): Answer Key — [task title] Answers (24pt): Provide the correct Spanish answer for each of the 7 exercises, numbered 1 to 7 to match the task slide.
+Also provide: a brief teacher script (how to introduce and run the task), simple pupil instructions in English, and one support option and one challenge option. Use only the vocabulary provided. Do not add extra vocabulary."
+4 Speaking: Sentences,4.4,"Read full Spanish sentences aloud accurately at natural pace, including tense markers, negatives and agreements","Read-aloud activity using sentences in different tenses and including at least one negative and one question per set. Teacher checks that tense endings, negatives and question intonation are produced correctly. Pupils then attempt to say the sentence from memory after one read.","You are creating a Spanish speaking task for [YEAR GROUP] pupils. Task type: Full sentence read-aloud fluency task Topic: [TOPIC] Vocabulary: [VOCABULARY LIST — use only this vocabulary unless told otherwise] Support level: [SUPPORT LEVEL] Target subskill: [TARGET SUBSKILL]
+Format the output as two PowerPoint slides:
+TASK SLIDE Title (28pt): [Write a short, specific task title] Exercises (24pt): Write exactly 7 exercises. Each exercise should require pupils to read a full Spanish sentence aloud at natural pace, producing tense markers, negatives and intonation accurately. Number each exercise 1 to 7.
+ANSWER SLIDE Title (28pt): Answer Key — [task title] Answers (24pt): Provide the correct Spanish answer for each of the 7 exercises, numbered 1 to 7 to match the task slide.
+Also provide: a brief teacher script (how to introduce and run the task), simple pupil instructions in English, and one support option and one challenge option. Use only the vocabulary provided. Do not add extra vocabulary."
+4 Speaking: Sentences,4.5,Respond spontaneously to simple oral questions in Spanish using full sentence answers,"1. Rapid Question Response — The teacher asks a question in Spanish; students answer aloud in a full sentence immediately.
+2. Hot Seat Questioning — A student answers questions from the teacher or class in full sentences for one minute without preparation.
+3. Question and Answer Relay — Students take turns asking and answering questions in full sentences around the class.
+4. Spontaneous Topic Response — The teacher announces a topic; students produce a full sentence response to an unscripted question aloud.
+5. Oral Question and Answer Test — Students respond to five teacher questions aloud in full sentences without written support.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Respond spontaneously to simple oral questions in Spanish using full sentence answers.
+The five tasks are:
+1. Rapid Question Response
+2. Hot Seat Questioning
+3. Question and Answer Relay
+4. Spontaneous Topic Response
+5. Oral Question and Answer Test
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Speaking: Sentences,4.6,"Translate spoken English sentences into Spanish aloud, selecting correct grammatical structures rather than word-for-word translation","1. Oral Sentence Translation — The teacher says an English sentence; students produce the Spanish equivalent aloud with correct grammar.
+2. Tense Selection Translation — Students hear English sentences in different tenses and translate them aloud using the correct Spanish tense.
+3. Structure-Focused Translation Race — Students translate a series of English sentences aloud as quickly as possible, focusing on natural Spanish structure.
+4. Word Order Correction Drill — Students translate a sentence aloud, then say it again if their first attempt used incorrect word order.
+5. Peer Translation Check — Students take turns providing an English sentence for their partner to translate aloud into grammatically accurate Spanish.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Translate spoken English sentences into Spanish aloud, selecting correct grammatical structures rather than word-for-word translation.
+The five tasks are:
+1. Oral Sentence Translation
+2. Tense Selection Translation
+3. Structure-Focused Translation Race
+4. Word Order Correction Drill
+5. Peer Translation Check
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Speaking: Extended Communication,5.1,"Deliver a structured spoken paragraph using a taught framework (point, reason, example, detail)","1. Framework Response Practice — Students use a point, reason, example, detail framework to deliver a spoken paragraph aloud on a given topic.
+2. Timed Paragraph Delivery — Students prepare for two minutes then deliver a structured paragraph within a set time aloud.
+3. Complete the Framework — The teacher provides the point; students deliver the reason, example and detail aloud.
+4. Peer Framework Feedback — Students listen to a partner deliver a structured paragraph and say aloud which framework elements they heard.
+5. Extended Spoken Response — Students deliver a full structured paragraph from a topic prompt with two minutes of preparation.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Deliver a structured spoken paragraph using a taught framework (point, reason, example, detail).
+The five tasks are:
+1. Framework Response Practice
+2. Timed Paragraph Delivery
+3. Complete the Framework
+4. Peer Framework Feedback
+5. Extended Spoken Response
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Speaking: Extended Communication,5.2,"Speak across a range of tenses within a single response, maintaining tense consistency and using time markers","1. Three-Tense Response — Students produce a spoken response using at least three tenses, with one sentence in each, on a given topic.
+2. Time Marker Drill — The teacher says a time marker such as ayer, mañana or normalmente; students produce a sentence in the appropriate tense aloud.
+3. Tense Consistency Check — Students deliver a short spoken paragraph and the class identifies any tense inconsistencies aloud.
+4. Tense Sequencing Practice — Students plan and say a response covering past, present and future in sequence using time markers.
+5. Extended Tense Response — Students produce a spoken paragraph that includes at least four tenses with appropriate time markers.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Speak across a range of tenses within a single response, maintaining tense consistency and using time markers.
+The five tasks are:
+1. Three-Tense Response
+2. Time Marker Drill
+3. Tense Consistency Check
+4. Tense Sequencing Practice
+5. Extended Tense Response
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Speaking: Extended Communication,5.3,"Use complex sentence structures in speech including subordinate clauses, relative clauses and varied connectives","1. Clause Extension Drill — Students hear a simple sentence and add a subordinate clause aloud using aunque, cuando, que or donde.
+2. Complex Sentence Production — Students produce a sentence containing a relative clause aloud from a given topic prompt.
+3. Connective Substitution Practice — Students express the same idea aloud using three different complex connectives in sequence.
+4. Sentence Building Chain — Each student adds a clause to a growing complex sentence, maintaining grammatical accuracy aloud.
+5. Oral Complex Translation — Students hear an English sentence and produce a Spanish equivalent aloud using a subordinate or relative clause structure.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Use complex sentence structures in speech including subordinate clauses, relative clauses and varied connectives.
+The five tasks are:
+1. Clause Extension Drill
+2. Complex Sentence Production
+3. Connective Substitution Practice
+4. Sentence Building Chain
+5. Oral Complex Translation
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Speaking: Extended Communication,5.4,"Deliver a coherent multi-point spoken response, sequencing ideas logically and developing points across six to eight sentences","1. Extended Oral Response — Students deliver a six to eight sentence spoken response on a given topic, sequencing ideas logically.
+2. Point Development Drill — Students take one idea and develop it aloud across three sentences, adding detail and evidence.
+3. Timed Multi-Point Response — Students produce a full multi-point spoken response within two minutes without stopping.
+4. Peer Coherence Check — Students deliver a response while a partner listens and checks aloud that each sentence follows logically.
+5. Oral Paragraph Reconstruction — Students hear a jumbled spoken response and say the sentences aloud in the correct logical order.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Deliver a coherent multi-point spoken response, sequencing ideas logically and developing points across six to eight sentences.
+The five tasks are:
+1. Extended Oral Response
+2. Point Development Drill
+3. Timed Multi-Point Response
+4. Peer Coherence Check
+5. Oral Paragraph Reconstruction
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Speaking: Extended Communication,5.5,Sustain a spoken interaction by responding to unpredictable follow-up questions in Spanish with extended answers,"1. Unpredictable Question Drill — The teacher asks unscripted follow-up questions; students respond aloud with extended answers in full sentences.
+2. Hot Seat Interaction — A student answers questions from the class on a topic for two minutes without preparation.
+3. Question Extension Practice — Students respond to a question aloud and then add a further sentence extending their answer unprompted.
+4. Conversation Relay — Students sustain a spoken exchange by taking turns asking and answering unscripted questions in Spanish.
+5. Spontaneous Spoken Interaction Test — Students participate in a short spoken exchange with the teacher, responding to three or four unpredictable questions.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Sustain a spoken interaction by responding to unpredictable follow-up questions in Spanish with extended answers.
+The five tasks are:
+1. Unpredictable Question Drill
+2. Hot Seat Interaction
+3. Question Extension Practice
+4. Conversation Relay
+5. Spontaneous Spoken Interaction Test
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Speaking: Extended Communication,5.6,Deliver an independent response to a photo card or role-play stimulus under timed conditions without preparation notes,"1. Timed Independent Response — Students receive a topic card with key words only and deliver a full independent spoken response within ninety seconds.
+2. Role-Play Practice — Students perform one side of a role-play scenario aloud within a set time without preparation notes.
+3. Stimulus Response Drill — Students hear a topic prompt verbally and produce a response on the spot without notes.
+4. Exam Condition Monologue — Students deliver a timed, independent spoken response under exam-style conditions with no written support.
+5. Extended Independent Response — Students choose a topic from a spoken list and deliver an independent response of six to eight sentences without notes.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Deliver an independent response to a photo card or role-play stimulus under timed conditions without preparation notes.
+The five tasks are:
+1. Timed Independent Response
+2. Role-Play Practice
+3. Stimulus Response Drill
+4. Exam Condition Monologue
+5. Extended Independent Response
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+(If the skill is LISTENING, add:) SLIDE 3 — TRANSCRIPT
+[Same title as Task 1] [Full transcript | Line spacing: 1.5 | Font: 22pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."

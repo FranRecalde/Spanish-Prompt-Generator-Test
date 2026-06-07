@@ -1,0 +1,704 @@
+﻿Level Name,Micro-step,Reading Subskill,Example tasks to develop the subskill,Copy and paste prompt template
+1 Reading: Sounds / Decoding,1.1,Recognise and read aloud familiar Spanish words by applying sound-spelling correspondences,"1. Read Aloud Round — Students read a list of familiar Spanish words aloud, applying correct Spanish sound-spelling rules.
+2. Phoneme-Grapheme Card Sort — Students match written letters or letter combinations to the Spanish sounds they represent.
+3. Choral Reading Drill — Students repeat familiar Spanish words aloud after the teacher, then read the same words independently.
+4. Sound-Spelling Rule Chart — Students read a set of words and sort them under the Spanish sound-spelling rule each word illustrates.
+5. Spot the Mispronunciation — Students read a sentence aloud and identify the word a partner has pronounced using the wrong Spanish sound.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Recognise and read aloud familiar Spanish words by applying sound-spelling correspondences.
+The five tasks are:
+1. Read Aloud Round
+2. Phoneme-Grapheme Card Sort
+3. Choral Reading Drill
+4. Sound-Spelling Rule Chart
+5. Spot the Mispronunciation
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Reading: Sounds / Decoding,1.2,Match written Spanish words to their spoken equivalents heard aloud,"1. Hear It, Find It — Students listen to a spoken Spanish word and circle the correct written form from a set of three options.
+2. Word-to-Sound Match — Students draw lines connecting spoken words to their correct written forms.
+3. Odd One Out Listening — Students hear three words read aloud and identify which written option does not match the spoken word.
+4. Dictation Shortlist — Students listen to a word and underline the correct written version from a numbered list.
+5. True or False Read-Back — Students listen to a word and decide whether the written form shown on the page is correct or not.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Match written Spanish words to their spoken equivalents heard aloud.
+The five tasks are:
+1. Hear It, Find It
+2. Word-to-Sound Match
+3. Odd One Out Listening
+4. Dictation Shortlist
+5. True or False Read-Back
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Reading: Sounds / Decoding,1.3,Identify familiar words within a short written Spanish text by scanning,"1. Word Hunt — Students scan a short Spanish text and circle every word from a given target list.
+2. Highlight and Count — Students scan a paragraph, highlight all words they recognise, and then count them.
+3. Treasure Trail — Students scan a text and locate a set of target words, writing the line number where each one appears.
+4. Find the Category — Students scan a text and list all words that belong to a given category, such as colours or numbers.
+5. Speed Scan — Students underline a list of target words in a short text as quickly as possible within a set time limit.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Identify familiar words within a short written Spanish text by scanning.
+The five tasks are:
+1. Word Hunt
+2. Highlight and Count
+3. Treasure Trail
+4. Find the Category
+5. Speed Scan
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Reading: Sounds / Decoding,1.4,Decode unfamiliar Spanish words aloud by applying phonological rules without vocabulary support,"1. Nonsense Word Read-Aloud — Students read invented Spanish-style words aloud using phonological rules, without any vocabulary support.
+2. New Word Pronunciation — Students decode a list of genuine but untaught Spanish words aloud, applying sound-spelling rules.
+3. Rule Application Sort — Students read a set of unfamiliar words and sort them by the phonological rule used to decode each one.
+4. Teacher-Pupil Decode Challenge — Students attempt to read unfamiliar words aloud before the teacher reveals the correct pronunciation.
+5. Phonological Pattern Spotting — Students read unfamiliar words and underline the letter combination that determined their pronunciation decision.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Decode unfamiliar Spanish words aloud by applying phonological rules without vocabulary support.
+The five tasks are:
+1. Nonsense Word Read-Aloud
+2. New Word Pronunciation
+3. Rule Application Sort
+4. Teacher-Pupil Decode Challenge
+5. Phonological Pattern Spotting
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+1 Reading: Sounds / Decoding,1.5,Recognise basic word-level grammatical features in written text: gender markers and common verb endings,"1. Gender Marker Highlight — Students read a word list and highlight masculine nouns in one colour and feminine nouns in another.
+2. Verb Ending Sort — Students read a set of infinitives and sort them into -ar, -er and -ir columns.
+3. Article-Noun Match — Students match definite articles to the correct nouns from a word bank, based on gender agreement.
+4. Spot the Grammatical Feature — Students read a short text and underline every gender marker and verb ending they can identify.
+5. Change the Ending — Students read nouns and write the correct definite article that matches the gender marker in each noun ending.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Recognise basic word-level grammatical features in written text: gender markers and common verb endings.
+The five tasks are:
+1. Gender Marker Highlight
+2. Verb Ending Sort
+3. Article-Noun Match
+4. Spot the Grammatical Feature
+5. Change the Ending
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Reading: Words,2.1,Match written Spanish vocabulary to English meanings from a taught list,"1. Word-Meaning Match — Students draw lines connecting Spanish words to their English meanings from a two-column list.
+2. Vocabulary Grid Fill — Students complete a grid by writing the English meaning next to each Spanish word from a taught list.
+3. Snap Pairs — Students play a memory card game matching Spanish words to their English equivalents.
+4. Translation Tick — Students read Spanish-English word pairs and tick those that are correct and cross those that are wrong.
+5. Definition Bingo — Students mark off Spanish words on a bingo card as their English definitions are read aloud.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Match written Spanish vocabulary to English meanings from a taught list.
+The five tasks are:
+1. Word-Meaning Match
+2. Vocabulary Grid Fill
+3. Snap Pairs
+4. Translation Tick
+5. Definition Bingo
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Reading: Words,2.2,"Choose the correct meaning of a Spanish word from multiple-choice options, including plausible distractors","1. Four-Option Multiple Choice — Students read a Spanish word and select the correct English meaning from four options, three of which are plausible distractors.
+2. False Friend Spotter — Students identify which multiple-choice option is a false friend and write one sentence explaining why it is wrong.
+3. Distractor Elimination — Students cross out the two most obviously wrong options first, then choose between the remaining two.
+4. Race to Correct — Students complete a multiple-choice vocabulary quiz individually, then compare answers with a partner to identify disagreements.
+5. Error Analysis — Students see a completed multiple-choice task with deliberate errors and identify which answers are wrong and why.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Choose the correct meaning of a Spanish word from multiple-choice options, including plausible distractors.
+The five tasks are:
+1. Four-Option Multiple Choice
+2. False Friend Spotter
+3. Distractor Elimination
+4. Race to Correct
+5. Error Analysis
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Reading: Words,2.3,Use cognate recognition and written context to infer the meaning of unfamiliar Spanish words,"1. Cognate Hunt — Students read a short text, underline all words they believe are cognates, and write a probable English meaning next to each.
+2. Context Clue Inference — Students read a sentence containing an underlined unfamiliar word and write what they think it means, noting which context words helped.
+3. Spot the Pattern — Students group a list of unfamiliar Spanish words by suffix or prefix pattern and write a shared English equivalent for each group.
+4. Read and Guess — Students read a short paragraph with several unknown words highlighted and write a probable meaning for each without a dictionary.
+5. Prove Your Inference — Students infer the meaning of an unfamiliar word from context and write one sentence of textual evidence that supports their inference.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Use cognate recognition and written context to infer the meaning of unfamiliar Spanish words.
+The five tasks are:
+1. Cognate Hunt
+2. Context Clue Inference
+3. Spot the Pattern
+4. Read and Guess
+5. Prove Your Inference
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Reading: Words,2.4,Recognise noun-adjective agreement and gender or number markers in written words,"1. Agreement Spot — Students read a list of noun-adjective pairs and mark whether the agreement is correct or incorrect.
+2. Error Correction — Students read sentences with deliberate agreement errors and rewrite each incorrect word with the correct ending.
+3. Agree the Adjective — Students read a noun and a base adjective form and write the correct agreed form in the gap.
+4. Colour-Code Agreement — Students highlight nouns in one colour and their agreeing adjectives in another within a short text.
+5. Sort by Agreement — Students sort a set of noun-adjective pairs into correct and incorrect columns, then correct all errors.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Recognise noun-adjective agreement and gender or number markers in written words.
+The five tasks are:
+1. Agreement Spot
+2. Error Correction
+3. Agree the Adjective
+4. Colour-Code Agreement
+5. Sort by Agreement
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+2 Reading: Words,2.5,"Translate individual written Spanish words into English accurately, distinguishing near-synonyms","1. Precise Translation — Students translate a list of individual Spanish words into English, choosing the most precise equivalent from two given options.
+2. Near-Synonym Sort — Students sort pairs of near-synonym translations and decide which best fits the Spanish original.
+3. Word Translation Check — Students see completed word translations and decide whether each English word choice is accurate or too vague.
+4. Best Fit Choice — Students read a Spanish word used in a short sentence and choose the most accurate English translation from three options.
+5. Translation Justification — Students translate five Spanish words and for each write one sentence explaining why they chose that English word over a near-synonym.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Translate individual written Spanish words into English accurately, distinguishing near-synonyms.
+The five tasks are:
+1. Precise Translation
+2. Near-Synonym Sort
+3. Word Translation Check
+4. Best Fit Choice
+5. Translation Justification
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Reading: Phrases / Chunks,3.1,Match written Spanish phrases to English translations from a presented answer list,"1. Phrase Match — Students draw lines connecting Spanish phrases to their English translations from a two-column answer bank.
+2. Correct Translation Tick — Students read Spanish-English phrase pairs, tick correct translations and cross incorrect ones.
+3. Translation Sort — Students cut up Spanish phrases and English translations and sort them into correctly matched pairs.
+4. First-Letter Clue Match — Students match phrases to translations using an answer bank where only the first letter of each English word is given.
+5. Phrase Translation Grid — Students complete a grid by writing the English translation next to each Spanish phrase from a given list.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Match written Spanish phrases to English translations from a presented answer list.
+The five tasks are:
+1. Phrase Match
+2. Correct Translation Tick
+3. Translation Sort
+4. First-Letter Clue Match
+5. Phrase Translation Grid
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Reading: Phrases / Chunks,3.2,Identify key words within phrases to determine overall meaning at gist level,"1. Content Word Underline — Students underline the one or two words in each phrase that carry the most meaning.
+2. Key Word Gist — Students read a phrase and write a one-word English gist answer based only on the content word they identified.
+3. Blank Out the Rest — Students cover all words except the content word in each phrase and predict what the full phrase might mean.
+4. Gist Ranking — Students read five phrases and rank them from easiest to understand from the key word alone to hardest.
+5. Three-Column Analysis — Students copy each phrase into a three-column table: full phrase, key word, gist meaning.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Identify key words within phrases to determine overall meaning at gist level.
+The five tasks are:
+1. Content Word Underline
+2. Key Word Gist
+3. Blank Out the Rest
+4. Gist Ranking
+5. Three-Column Analysis
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Reading: Phrases / Chunks,3.3,"Recognise opinion phrases, negative structures and common connectives in written Spanish phrases","1. Phrase Categorisation — Students sort a list of Spanish phrases into three columns: opinion, negative, connective.
+2. Negative Spotter — Students read a set of phrases, underline any negative word or structure, and rewrite the phrase as a positive statement.
+3. Opinion Marker Highlight — Students read a paragraph and highlight all opinion phrases in one colour.
+4. Connective Identification — Students read a text, circle all connectives, and write beside each one what it signals, such as addition, contrast or reason.
+5. True or False: Opinion Edition — Students read a statement about a Spanish phrase and decide whether it correctly identifies the opinion, negative or connective present.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Recognise opinion phrases, negative structures and common connectives in written Spanish phrases.
+The five tasks are:
+1. Phrase Categorisation
+2. Negative Spotter
+3. Opinion Marker Highlight
+4. Connective Identification
+5. True or False: Opinion Edition
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Reading: Phrases / Chunks,3.4,"Decide whether English statements about a short written text are true, false or not mentioned","1. True, False, Not Mentioned — Students read a short Spanish text and a set of English statements and mark each as true, false or not mentioned.
+2. Evidence Find — Students complete a true, false, not-mentioned task and for each answer write the Spanish phrase that supports their decision.
+3. Not-Mentioned Distinction — Students focus only on the not-mentioned category and decide whether information is contradicted in the text or simply absent.
+4. Error Hunt — Students are given a completed true, false, not-mentioned task with deliberate errors and identify which answers are wrong.
+5. Write the Statement — Students read a short text and write their own true statement, false statement and not-mentioned statement for a partner to answer.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Decide whether English statements about a short written text are true, false or not mentioned.
+The five tasks are:
+1. True, False, Not Mentioned
+2. Evidence Find
+3. Not-Mentioned Distinction
+4. Error Hunt
+5. Write the Statement
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Reading: Phrases / Chunks,3.5,"Recognise taught grammatical patterns within written phrases: verb+infinitive, agreement, prepositions","1. Pattern Underline — Students underline the grammatical pattern in each phrase and label it as verb + infinitive, agreement or preposition.
+2. Pattern Sort — Students sort a list of Spanish phrases into three groups: verb + infinitive, agreement, and preposition phrase.
+3. Pattern Spotting in Context — Students read a short paragraph, circle every example of a taught grammatical pattern, and state which rule applies.
+4. Complete the Pattern — Students read partial phrases with a grammar pattern and complete them using the correct form from a word bank.
+5. Right or Wrong — Students read a phrase and decide whether the grammatical pattern is used correctly, then correct any errors they find.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Recognise taught grammatical patterns within written phrases: verb+infinitive, agreement, prepositions.
+The five tasks are:
+1. Pattern Underline
+2. Pattern Sort
+3. Pattern Spotting in Context
+4. Complete the Pattern
+5. Right or Wrong
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+3 Reading: Phrases / Chunks,3.6,"Translate short Spanish phrases into English accurately, controlling word order and negatives","1. Phrase Translation — Students translate a list of short Spanish phrases into English independently, without an answer bank.
+2. Word Order Correction — Students read a phrase translation with the English words in the wrong order and rewrite it correctly.
+3. Negative Control — Students translate phrases that include negatives and explain in brackets how the negative changed the meaning.
+4. Translation Comparison — Students compare two English translations of the same phrase and decide which is more accurate, explaining why.
+5. Back-Translation Check — Students translate a phrase into English, then translate their English back into Spanish and compare with the original to identify errors.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Translate short Spanish phrases into English accurately, controlling word order and negatives.
+The five tasks are:
+1. Phrase Translation
+2. Word Order Correction
+3. Negative Control
+4. Translation Comparison
+5. Back-Translation Check
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Reading: Sentences,4.1,Identify the main meaning of a simple Spanish sentence (gist comprehension),"1. Sentence Gist — Students read a Spanish sentence and choose the best gist summary from three English options.
+2. One-Word Summary — Students read a sentence and write a single English word that captures its main idea.
+3. Gist Match — Students match Spanish sentences to gist summaries from an answer bank.
+4. Gist or Detail — Students read a sentence and decide whether the English statement given reflects the gist or a specific detail.
+5. My Gist — Students read a sentence, write their gist answer, and compare it with a partner to identify any differences in interpretation.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Identify the main meaning of a simple Spanish sentence (gist comprehension).
+The five tasks are:
+1. Sentence Gist
+2. One-Word Summary
+3. Gist Match
+4. Gist or Detail
+5. My Gist
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Reading: Sentences,4.2,Extract specific factual detail from written Spanish sentences by scanning accurately,"1. Comprehension Questions — Students read a Spanish sentence and answer a specific detail question about it in English.
+2. Detail Grid — Students scan a set of sentences and complete a grid extracting specific information: who, what, where and when.
+3. Right Detail, Wrong Detail — Students read a sentence and two English statements about it, and identify which gives the correct specific detail.
+4. Find the Answer — Students scan a short text to locate the sentence that answers a specific English question.
+5. Detail vs Gist — Students read sentences, sort questions into gist questions and detail questions, and then answer only the detail questions.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Extract specific factual detail from written Spanish sentences by scanning accurately.
+The five tasks are:
+1. Comprehension Questions
+2. Detail Grid
+3. Right Detail, Wrong Detail
+4. Find the Answer
+5. Detail vs Gist
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Reading: Sentences,4.3,Identify tense and time reference in written Spanish sentences,"Tense identification task. Pupils read seven Spanish sentences using a mix of present, preterite and immediate future tenses. For each, they write the tense and the word or ending that told them. Focus on grammatical identification accuracy, not translation.","You are creating a Spanish tense identification reading task for [YEAR GROUP] pupils. Task type: Identifying verb tense and time reference in written Spanish sentences. Topic: [TOPIC]. Vocabulary: [VOCABULARY LIST — use only this vocabulary unless told otherwise]. Support level: [SUPPORT LEVEL]. Target subskill: Identifying tense and time reference in written sentences including present, preterite and immediate future. Generate the following: 1. Seven Spanish sentences in mixed tenses (present, preterite, immediate future; at least two of each). 2. A task grid with three columns: sentence / tense identified / evidence (word or ending indicating the tense). 3. Teacher script. 4. Pupil instructions in simple English with a reminder of key tense markers to look for. 5. Answer key with the relevant verb form or time marker highlighted in each sentence. 6. Notes on common errors: confusing tense markers, missing time adverbs, regular vs irregular preterite confusion. 7. A challenge: pupils translate the verb phrase only (not the whole sentence) to confirm tense in English. Use only the vocabulary provided. Do not add extra vocabulary. Present this as a PowerPoint task. Each task should have exactly seven exercises. Format the output as two slides per task: Task Slide — task title at 28pt, each exercise at 24pt. After each task slide, include an Answer Slide — Answer Key title at 28pt, each answer at 24pt."
+4 Reading: Sentences,4.4,"Detect how negatives, qualifiers, intensifiers and time markers change meaning in written sentences","1. Meaning Modifier Highlight — Students read sentences and highlight every negative, qualifier, intensifier or time marker, then explain in English how it changes the meaning.
+2. Remove and Compare — Students read a sentence, remove the modifier, and write in English how the meaning changes without it.
+3. Modifier Sort — Students sort a list of Spanish words into categories: negative, qualifier, intensifier and time marker.
+4. True or False: Modified Meaning — Students read a sentence containing a modifier and a statement about it, and decide whether the statement correctly reflects the modified meaning.
+5. Catch the Error — Students read sentences alongside incorrect English translations that have missed a modifier, identify the error, and write the correct translation.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Detect how negatives, qualifiers, intensifiers and time markers change meaning in written sentences.
+The five tasks are:
+1. Meaning Modifier Highlight
+2. Remove and Compare
+3. Modifier Sort
+4. True or False: Modified Meaning
+5. Catch the Error
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Reading: Sentences,4.5,Read sentences containing unfamiliar vocabulary and use context to infer meaning,"1. Contextual Inference — Students read a sentence with one underlined unfamiliar word and write a probable English meaning, then explain which other words helped.
+2. Prove It — Students infer the meaning of an unknown word from a sentence and write one sentence of textual evidence that supports their inference.
+3. Inference Scale — Students rate their confidence in each inference from 1 to 3 and explain their reasoning for each rating.
+4. Context Clue Category — Students identify what type of context clue helped them for each unfamiliar word: grammar position, nearby known word, cognate pattern or topic knowledge.
+5. Inference and Check — Students write their inference for each unknown word, then compare with a partner to see whether they used the same context clues.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Read sentences containing unfamiliar vocabulary and use context to infer meaning.
+The five tasks are:
+1. Contextual Inference
+2. Prove It
+3. Inference Scale
+4. Context Clue Category
+5. Inference and Check
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+4 Reading: Sentences,4.6,Translate full Spanish sentences into English accurately,"1. Full Sentence Translation — Students translate a set of Spanish sentences into English, attending to tense, negation and word order.
+2. Translation Comparison — Students compare two English translations of the same sentence and choose the more accurate one, explaining why.
+3. Error Correction — Students read completed sentence translations with deliberate errors and rewrite each sentence correctly.
+4. Tense and Negation Focus — Students translate sentences and annotate each one with the tense used and any negatives present.
+5. Back-Translation Check — Students translate a sentence into English, then translate their version back into Spanish and compare with the original to identify any accuracy losses.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Translate full Spanish sentences into English accurately.
+The five tasks are:
+1. Full Sentence Translation
+2. Translation Comparison
+3. Error Correction
+4. Tense and Negation Focus
+5. Back-Translation Check
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Reading: Extended Communication,5.1,Read a short paragraph and identify the main idea and overall viewpoint,"1. Main Idea Selection — Students read a short paragraph and choose the best summary of its main idea from three English options.
+2. Viewpoint Label — Students read a paragraph and write whether the writer's viewpoint is positive, negative or mixed, with one piece of textual evidence.
+3. Headline Write — Students read a paragraph and write a short English headline that captures its main idea.
+4. Paragraph Gist Match — Students match short paragraphs to their main idea statements from an answer bank.
+5. Main Idea Justification — Students write the main idea of a paragraph in one English sentence and then underline the Spanish phrase that led them to that conclusion.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Read a short paragraph and identify the main idea and overall viewpoint.
+The five tasks are:
+1. Main Idea Selection
+2. Viewpoint Label
+3. Headline Write
+4. Paragraph Gist Match
+5. Main Idea Justification
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Reading: Extended Communication,5.2,"Answer comprehension questions in English on a Spanish paragraph, covering both gist and specific detail","1. Mixed Comprehension Questions — Students read a paragraph and answer a set of questions in English that include both gist and specific detail questions.
+2. Question Type Sort — Students sort a set of comprehension questions into gist questions and detail questions before answering them.
+3. Find the Evidence — Students answer comprehension questions and for each answer write the Spanish phrase that contains the evidence.
+4. Gist First, Then Detail — Students answer gist questions about a paragraph first, then re-read for specific detail questions, reflecting on how their reading strategy changed.
+5. Question Writing — Students read a paragraph and write one gist question and one specific detail question that could be answered from the text.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Answer comprehension questions in English on a Spanish paragraph, covering both gist and specific detail.
+The five tasks are:
+1. Mixed Comprehension Questions
+2. Question Type Sort
+3. Find the Evidence
+4. Gist First, Then Detail
+5. Question Writing
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Reading: Extended Communication,5.3,Track tense shifts and time reference across a multi-sentence Spanish paragraph,"1. Tense Timeline — Students read a paragraph and place the events described on a timeline showing past, present and future.
+2. Tense Shift Annotation — Students read a paragraph and annotate each sentence with the tense used, highlighting where the tense changes.
+3. Time Marker Underline — Students underline all time markers in a paragraph and write beside each one whether it signals past, present or future.
+4. Tense Tracking Table — Students complete a table with three columns: sentence, verb, tense, working through a full paragraph systematically.
+5. Implied Tense Detection — Students identify sentences where the tense is implied by a previous time adverb rather than stated by a verb ending.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Track tense shifts and time reference across a multi-sentence Spanish paragraph.
+The five tasks are:
+1. Tense Timeline
+2. Tense Shift Annotation
+3. Time Marker Underline
+4. Tense Tracking Table
+5. Implied Tense Detection
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Reading: Extended Communication,5.4,"Identify implied meaning, attitude and opinion in extended written text (inference)","1. Inference Questions — Students answer inference questions about a paragraph, supporting each answer with a quotation from the text.
+2. Attitude Label — Students read an extended text and label sections as positive, negative, ambivalent or uncertain, with Spanish evidence for each.
+3. What Is Not Said — Students read a paragraph and write one thing the writer implies but does not state directly.
+4. Word Choice Analysis — Students identify three specific words or phrases the writer uses and explain what each implies about attitude or opinion.
+5. Inference vs Fact — Students read a set of statements about a text and sort them into things that are directly stated and things that are implied.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Identify implied meaning, attitude and opinion in extended written text (inference).
+The five tasks are:
+1. Inference Questions
+2. Attitude Label
+3. What Is Not Said
+4. Word Choice Analysis
+5. Inference vs Fact
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Reading: Extended Communication,5.5,Read a multi-paragraph text and understand how ideas link and develop across the whole text,"1. Paragraph Summary Chain — Students write a one-sentence English summary of each paragraph and then explain how one paragraph leads to the next.
+2. Cohesive Device Highlight — Students highlight all connectives, pronouns and repeated key words in a multi-paragraph text and explain what each one links.
+3. Paragraph Sequencing — Students read a set of scrambled paragraph summaries and put them in the correct order based on the full text.
+4. Argument Development Map — Students complete a flow diagram showing how the main idea is introduced, developed and concluded across the paragraphs.
+5. Text Structure Analysis — Students label each paragraph with its function, such as introduction, development, contrast or conclusion, and explain their choices.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Read a multi-paragraph text and understand how ideas link and develop across the whole text.
+The five tasks are:
+1. Paragraph Summary Chain
+2. Cohesive Device Highlight
+3. Paragraph Sequencing
+4. Argument Development Map
+5. Text Structure Analysis
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."
+5 Reading: Extended Communication,5.6,"Translate a short Spanish paragraph into English accurately, preserving tense, cohesion and meaning","1. Paragraph Translation — Students translate a short Spanish paragraph into English, preserving tense, cohesion and word order throughout.
+2. Cohesion Check — Students translate a paragraph and then check whether their translation reads as a unified whole, rewriting any sentence that feels disconnected.
+3. Tense Accuracy Review — Students translate a paragraph and annotate each verb to confirm that the tense has been preserved correctly.
+4. Translation Comparison — Students compare two translations of the same paragraph and explain which is more accurate and why, using specific examples.
+5. Error Hunt — Students read a completed paragraph translation with deliberate errors in tense, negatives or cohesion, and rewrite it correctly.","You are a Spanish curriculum expert and task designer with 30 years of experience. Generate five classroom activities for the subskill: Translate a short Spanish paragraph into English accurately, preserving tense, cohesion and meaning.
+The five tasks are:
+1. Paragraph Translation
+2. Cohesion Check
+3. Tense Accuracy Review
+4. Translation Comparison
+5. Error Hunt
+Teacher options (fill in before running):
+Year group: [Year 7 | Year 8 | Year 9 | Year 10 | Year 11]
+Difficulty: [Foundation | Core | Higher]
+Scaffolding: [Full scaffold | Partial scaffold | No scaffold]
+Number of items per task: [7 | 8 | 9 | 10 | 11 | 12]
+Topic: [e.g. Family and relationships | School and education | Holidays and travel | Free time and hobbies | Health and lifestyle | Environment | Technology | Work and future plans]
+Vocabulary list: [paste target words and phrases here — the activity must draw only from this list]
+Output format — strict rules: Output only the slides below, in order, for all five tasks. No warnings. No explanations. No additional commentary. No code blocks. No markdown formatting. Plain text only. Labels must appear exactly as written. Do not generate any task that requires images, photographs, illustrations, or visual prompts of any kind.
+SLIDE 1 — TASK 1: [TASK TITLE]
+Student instruction: [One clear sentence written for a student]
+Items: [Minimum 7, maximum 12 items, laid out for a 4:3 PowerPoint slide] Font: Title = 28pt | Instructions = 20pt | Items = 20pt
+SLIDE 2 — TASK 1 ANSWERS
+[Same title as Slide 1] [Answers clearly matched to items | Font: 20pt]
+Repeat the same structure for Tasks 2, 3, 4, and 5, incrementing slide numbers correctly.
+Do not use code blocks, markdown, backticks, or any formatting symbols. Output plain text only, exactly as specified."

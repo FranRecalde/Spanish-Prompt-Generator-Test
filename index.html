@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spanish Prompt Generator</title>
+    <link rel="stylesheet" href="style.css?v=4">
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <h1>Spanish Prompt Generator</h1>
+        <p>Select a skill and subskill, fill in the options, then generate your prompt.</p>
+      </header>
+
+      <div id="status-message" class="status-message" role="status" aria-live="polite">
+        Loading prompt data...
+      </div>
+
+      <form id="prompt-form" novalidate>
+        <section class="form-section" aria-labelledby="skill-heading">
+          <h2 id="skill-heading">Step 1: Select Skill</h2>
+          <label for="skill-select">Skill</label>
+          <select id="skill-select" name="skill" disabled>
+            <option value="">-- Select a skill --</option>
+            <option value="Listening">Listening</option>
+            <option value="Reading">Reading</option>
+            <option value="Speaking">Speaking</option>
+            <option value="Writing">Writing</option>
+          </select>
+          <p class="field-help" id="skill-help">Skills become available after their CSV data has loaded.</p>
+        </section>
+
+        <section class="form-section" aria-labelledby="subskill-heading">
+          <h2 id="subskill-heading">Step 2: Select Subskill</h2>
+          <label for="subskill-select">Subskill</label>
+          <select id="subskill-select" name="subskill" disabled>
+            <option value="">-- Select a skill first --</option>
+          </select>
+          <p class="field-help" id="subskill-help">Choose a skill to load its subskills.</p>
+        </section>
+
+        <section class="form-section" aria-labelledby="options-heading">
+          <h2 id="options-heading">Step 3: Teacher Options</h2>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="year-group">Year group</label>
+              <select id="year-group" name="year-group">
+                <option value="">-- Select year group --</option>
+                <option>Year 7</option>
+                <option>Year 8</option>
+                <option>Year 9</option>
+                <option>Year 10</option>
+                <option>Year 11</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="difficulty">Difficulty</label>
+              <select id="difficulty" name="difficulty">
+                <option value="">-- Select difficulty --</option>
+                <option>Foundation</option>
+                <option>Core</option>
+                <option>Higher</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="scaffolding">Scaffolding</label>
+              <select id="scaffolding" name="scaffolding">
+                <option value="">-- Select scaffolding --</option>
+                <option>Full scaffold</option>
+                <option>Partial scaffold</option>
+                <option>No scaffold</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="num-items">Number of items per task</label>
+              <select id="num-items" name="num-items">
+                <option value="">-- Select number --</option>
+                <option>7</option>
+                <option>8</option>
+                <option>9</option>
+                <option>10</option>
+                <option>11</option>
+                <option>12</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="vocabulary-group" aria-labelledby="vocabulary-heading">
+            <legend id="vocabulary-heading">Vocabulary Selection</legend>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="vocab-cycle">Cycle</label>
+                <select id="vocab-cycle" name="vocab-cycle" disabled>
+                  <option value="">-- Select year group first --</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="vocab-course-tier">Course Tier</label>
+                <select id="vocab-course-tier" name="vocab-course-tier" disabled>
+                  <option value="">-- Select cycle first --</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <span class="field-label" id="vocab-tier-label">Vocabulary Tier</span>
+                <div id="vocab-tier" class="checkbox-list checkbox-list-compact disabled" role="group" aria-labelledby="vocab-tier-label">
+                  <p class="field-help">Select course tier first.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="vocab-sentence-builder">Sentence Builder</label>
+                <select id="vocab-sentence-builder" name="vocab-sentence-builder" disabled>
+                  <option value="">-- Select vocabulary tier first --</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="vocab-question">Sentence Builder Question</label>
+              <select id="vocab-question" name="vocab-question" disabled>
+                <option value="">-- Select sentence builder first --</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="vocab-items-label">Select vocabulary items</span>
+              <button type="button" id="vocab-select-all" class="outline-button small-button hidden">Select all</button>
+              <div id="vocab-items" class="checkbox-list disabled" role="group" aria-labelledby="vocab-items-label">
+                <p class="field-help">Select a sentence builder to load vocabulary items.</p>
+              </div>
+            </div>
+
+            <input id="vocab-list" name="vocab-list" type="hidden" value="">
+            <p class="field-help" id="vocab-message" role="status" aria-live="polite">Choose a year group to begin vocabulary selection.</p>
+          </fieldset>
+        </section>
+
+        <div class="actions">
+          <button type="button" id="generate-btn" class="primary-button">Generate Prompt</button>
+        </div>
+      </form>
+
+      <section class="output-section" aria-labelledby="output-heading">
+        <div class="output-header">
+          <h2 id="output-heading">Generated Prompt</h2>
+          <button type="button" id="copy-btn" class="outline-button hidden">Copy prompt</button>
+        </div>
+
+        <textarea id="prompt-output" placeholder="Your generated prompt will appear here." rows="12" readonly></textarea>
+
+        <div class="export-actions" aria-label="Export generated prompt">
+          <button type="button" id="export-claude" class="outline-button" disabled>Export to Claude</button>
+          <button type="button" id="export-chatgpt" class="outline-button" disabled>Export to ChatGPT</button>
+          <button type="button" id="export-copilot" class="outline-button" disabled>Export to Copilot</button>
+        </div>
+
+        <p id="export-message" class="export-message hidden" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="app.js?v=4"></script>
+  </body>
+</html>
